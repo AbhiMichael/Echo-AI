@@ -1,0 +1,18 @@
+{
+  "assistant_name": "ECHO",
+  "version": "1.0.0",
+  "ai_provider": "groq",
+  "gemini_api_key": "",
+  "gemini_model": "gemini-1.5-flash",
+  "groq_api_key": "",
+  "groq_model": "groq/compound",
+  "ollama_url": "http://localhost:11434",
+  "ollama_model": "llama3",
+  "fallback_model": "rule-engine",
+  "server_host": "127.0.0.1",
+  "server_port": 8000,
+  "database_path": "memory/assistant.db",
+  "allowed_paths": [
+    "C:\\Users\\Public"
+  ]
+}

@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Electron / Vite
+node_modules/
+desktop/dist/
+desktop/dist-electron/
+*.log
+
+# Local state, database & captures
+backend/memory/*.db
+backend/memory/*.sqlite*
+screenshots/
+backend/screenshots/
+
+# Secrets & local config
+.env
+.env.*
+config/settings.json
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "open_application": { "enabled": true, "requires_confirmation": false },
+  "open_website": { "enabled": true, "requires_confirmation": false },
+  "browser_search": { "enabled": true, "requires_confirmation": false },
+  "get_system_info": { "enabled": true, "requires_confirmation": false },
+  "create_folder": { "enabled": true, "requires_confirmation": true },
+  "search_files": { "enabled": true, "requires_confirmation": false },
+  "read_file": { "enabled": true, "requires_confirmation": false },
+  "scroll_screen": { "enabled": true, "requires_confirmation": false },
+  "take_screenshot": { "enabled": true, "requires_confirmation": false },
+  "clipboard": { "enabled": true, "requires_confirmation": false },
+  "set_reminder": { "enabled": true, "requires_confirmation": false },
+  "press_key": { "enabled": true, "requires_confirmation": false }
+}
+
+

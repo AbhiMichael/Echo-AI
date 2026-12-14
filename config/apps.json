@@ -1,0 +1,9 @@
+{
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "vscode": "code",
+  "notepad": "notepad.exe",
+  "calc": "calc.exe",
+  "explorer": "explorer.exe",
+  "cmd": "cmd.exe",
+  "edge": "msedge.exe"
+}
